@@ -1,9 +1,222 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Escalation news, announcements, and community updates."><title>News & Blog | Escalation</title><link rel="stylesheet" href="css/style.css"><script src="js/main.js" defer></script></head>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Newsroom | Escalation</title>
+
+    <meta name="description" content="The official Escalation newsroom. Read announcements, development updates, and community news.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
 <body>
-<div class="announcement"><span class="pulse"></span> ESCALATION NEWS DESK <span class="announcement-divider">/</span> OFFICIAL UPDATES</div>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">E</span><span>ESCALATION<small>COMMUNITY NETWORK</small></span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Home</a><a class="active" href="blog.html">News & Blog</a><a href="development.html">Development</a><a href="about.html">About</a><a class="nav-discord" href="https://discord.gg/" target="_blank" rel="noopener">Join Discord ↗</a></nav></header>
-<main><section class="page-hero wrap"><div class="eyebrow">THE NEWS DESK / 02</div><h1>News & <span>updates.</span></h1><p>Announcements, community news, and approved development reveals from across Escalation.</p></section>
-<section class="section wrap"><div class="blog-toolbar"><span class="toolbar-label">BROWSE THE FEED</span><div class="filters" role="group" aria-label="Filter posts"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="announcement">Announcements</button><button class="filter" data-filter="development">Development</button><button class="filter" data-filter="community">Community</button></div></div><div class="post-grid blog-grid" id="blog-posts"></div><p class="empty-state" id="empty-state" hidden>No posts in this category yet.</p></section></main>
-<footer class="footer wrap"><a class="brand footer-brand" href="index.html"><span class="brand-mark">E</span><span>ESCALATION<small>COMMUNITY NETWORK</small></span></a><span>© <span id="year"></span> ESCALATION. ALL RIGHTS RESERVED.</span><a href="index.html">BACK HOME ↑</a></footer>
-</body></html>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                ESCALATION<span>.</span>
+            </a>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="blog.html" class="active">News</a>
+                <a href="development.html">Development</a>
+                <a href="about.html">About</a>
+            </nav>
+
+            <a href="#" class="community-button">
+                Join Community
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- NEWSROOM HERO -->
+    <main>
+
+        <section class="page-hero">
+            <div class="page-hero-content">
+
+                <p class="eyebrow">THE ESCALATION NETWORK</p>
+
+                <h1>
+                    THE <span>NEWSROOM.</span>
+                </h1>
+
+                <p>
+                    Announcements, updates, community highlights,
+                    and everything happening across Escalation.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- NEWS FILTERS -->
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">STAY INFORMED</p>
+                    <h2>Latest Stories</h2>
+                </div>
+            </div>
+
+            <div class="news-filters">
+                <button class="filter-button active" data-filter="all">
+                    All Posts
+                </button>
+
+                <button class="filter-button" data-filter="announcement">
+                    Announcements
+                </button>
+
+                <button class="filter-button" data-filter="development">
+                    Development
+                </button>
+
+                <button class="filter-button" data-filter="community">
+                    Community
+                </button>
+            </div>
+
+
+            <!-- ARTICLES -->
+            <div class="blog-grid">
+
+                <article class="blog-card" data-category="announcement">
+
+                    <div class="blog-card-image announcement-image">
+                        <span>ANNOUNCEMENT</span>
+                    </div>
+
+                    <div class="blog-card-content">
+
+                        <p class="news-date">DECEMBER 30, 2026</p>
+
+                        <h3>Welcome to the Escalation Newsroom</h3>
+
+                        <p>
+                            Our official newsroom is under construction.
+                            Check back soon for announcements and updates
+                            from the Escalation team.
+                        </p>
+
+                        <span class="article-status">
+                            <span class="status-dot"></span>
+                            PLACEHOLDER
+                        </span>
+
+                    </div>
+                </article>
+
+
+                <article class="blog-card" data-category="development">
+
+                    <div class="blog-card-image development-image">
+                        <span>DEVELOPMENT</span>
+                    </div>
+
+                    <div class="blog-card-content">
+
+                        <p class="news-date">COMING SOON</p>
+
+                        <h3>Behind the Development</h3>
+
+                        <p>
+                            Follow our development journey, discover
+                            upcoming features, and see what the team
+                            is working on.
+                        </p>
+
+                        <span class="article-status">
+                            <span class="status-dot"></span>
+                            PLACEHOLDER
+                        </span>
+
+                    </div>
+                </article>
+
+
+                <article class="blog-card" data-category="community">
+
+                    <div class="blog-card-image community-image">
+                        <span>COMMUNITY</span>
+                    </div>
+
+                    <div class="blog-card-content">
+
+                        <p class="news-date">COMING SOON</p>
+
+                        <h3>Community Spotlight</h3>
+
+                        <p>
+                            Highlighting the people, events, and
+                            memorable moments that make Escalation
+                            what it is.
+                        </p>
+
+                        <span class="article-status">
+                            <span class="status-dot"></span>
+                            PLACEHOLDER
+                        </span>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SUBMISSION INFORMATION -->
+        <section class="community-section">
+
+            <p class="eyebrow">HAVE SOMETHING TO SHARE?</p>
+
+            <h2>Be Part of the Story.</h2>
+
+            <p>
+                Community news and selected updates may be
+                featured in the Escalation newsroom.
+                All submissions are reviewed before publication.
+            </p>
+
+            <a href="about.html" class="primary-button">
+                Contact Escalation
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <a href="index.html" class="logo">
+                ESCALATION<span>.</span>
+            </a>
+
+            <p>The official Escalation community website.</p>
+
+            <p class="copyright">
+                © 2026 Escalation. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
